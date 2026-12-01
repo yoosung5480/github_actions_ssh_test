@@ -5,4 +5,5 @@
 2. 시크릿 등록 
 ![alt text](image.png)
 ![alt text](image-1.png)
-3. push!
+3. 성공이미지 
+![alt text](image-2.png)
